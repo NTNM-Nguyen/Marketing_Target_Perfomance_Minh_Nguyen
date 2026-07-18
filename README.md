@@ -1,6 +1,8 @@
 # Term Deposit Telephonic Marketing Campaign Analysis
 
-![Marketing_dashboard](https://github.com/user-attachments/assets/69345d05-3ac8-4f1a-86b0-36a41bc13df4)
+<img width="1946" height="1246" alt="image" src="https://github.com/user-attachments/assets/40609a72-0165-49e7-97c3-b30d32d46e9d" />
+<img width="1942" height="1246" alt="image" src="https://github.com/user-attachments/assets/c1c64e5d-22b9-4895-be36-55671aa93d32" />
+
 
 ## Project Background
 Term deposits are a major source of income for banks, offering customers fixed-term investments with guaranteed returns. To promote term deposits, banks employ multiple outreach strategies, including email, advertising, digital marketing, and telephonic campaigns. While telephonic marketing remains one of the most effective channels, it is also costly due to the need for large call centers. This project focuses on analyzing **three years of telephonic marketing data (50,000 records)** to identify customer segments most likely to convert, enabling more targeted and cost-effective campaigns.
